@@ -1,0 +1,24 @@
+=== RAPORT SARCINA 2.1 ===
+Data: Apr  1 2026
+==========================
+
+
+=== Initializare tablou ===
+Dimensiune: 30
+
+=== Afisare tablou ===
+Dimensiune: 30
+Primele 20 elemente: 5958 3886 7451 4279 6760 6355 4411 7166 6658 7402 1496 8684 8052 5954 9752 8437 754 3085 9908 4473 
+
+
+=== Cautare Linear Search ===
+Numar cautat: 9752
+Linear Search: 0.000000 secunde (gasit la pozitia 14)
+
+
+=== Cautare Binary Search ===
+Numar cautat: 8909
+Binary Search: 0.000000 secunde (gasit la pozitia 27)
+
+Memorie eliberata
+

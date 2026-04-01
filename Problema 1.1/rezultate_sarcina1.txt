@@ -1,0 +1,32 @@
+=== RAPORT SARCINA 1.1 ===
+Data: Apr  1 2026
+==========================
+
+
+=== Initializare tablou ===
+Dimensiune: 30
+
+=== Afisare tablou ===
+Dimensiune: 30
+Primele 20 elemente: 5632 389 506 12 1111 6898 8078 4982 3899 2385 3519 4280 9620 2489 5992 1332 5931 5571 676 1302 
+
+
+=== Sortare simpla ===
+Metoda aleasa: Bubble Sort
+Timp executie Bubble Sort: 0.000000 secunde
+
+=== Afisare tablou ===
+Dimensiune: 30
+Primele 20 elemente: 12 389 470 506 676 700 1092 1111 1302 1332 2385 2489 2652 2908 3519 3899 4280 4982 5339 5571 
+
+
+=== Sortare avansata ===
+Metoda aleasa: Quick Sort
+Timp executie Quick Sort: 0.000000 secunde
+
+=== Afisare tablou ===
+Dimensiune: 30
+Primele 20 elemente: 12 389 470 506 676 700 1092 1111 1302 1332 2385 2489 2652 2908 3519 3899 4280 4982 5339 5571 
+
+Memorie eliberata
+
